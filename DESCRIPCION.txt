@@ -1,0 +1,95 @@
+CONTEXTO BOLIVIANO — SKILL PARA CLAUDE CODE
+============================================
+
+RESUMEN
+-------
+Una skill especializada que contextualiza automáticamente el asesoramiento sobre negocios,
+emprendimiento, finanzas, importación, aduanas, tributación y marketing EN LA REALIDAD BOLIVIANA ACTUAL.
+
+No asume que Bolivia funciona como un país desarrollado. Captura la informalidad estructural,
+la crisis cambiaria (oficial vs. paralelo), los bloqueos de carreteras, la corrupción aduanera,
+la tributación kafkiana, y — lo más importante — la centralidad de la relación personal en
+los negocios.
+
+Diseñada para Cochabamba en particular, aplicable a todo Bolivia.
+
+QUÉ HACE
+--------
+✓ Te hace preguntar el dólar paralelo actual (no inventa números).
+✓ Costea importaciones REALISTAMENTE (GA + IVA + almacenaje + despachante + márgenes de imprevistos).
+✓ Advierte sobre tiempos 30-50% más largos, riesgo de bloqueo, stock de seguridad.
+✓ Te ayuda a elegir régimen tributario sin matar el flujo de caja (RTS → Régimen General → SRL/SA).
+✓ Explica qué canales de marketing REALMENTE funcionan en Cochabamba (WhatsApp >> Google Ads).
+✓ Diferencia entre regiones (Cochabamba ≠ Santa Cruz ≠ La Paz ≠ Tarija).
+✓ Conecta negocios con la "viveza criolla", los bloqueos de carreteras, y la primacía de la confianza.
+
+INSTALACIÓN
+-----------
+1. Descarga la carpeta "contexto-boliviano" del repositorio.
+2. Copia a: ~/.claude/skills/contexto-boliviano/ (Linux/Mac) o %USERPROFILE%\.claude\skills\ (Windows).
+3. Reinicia Claude Code.
+4. Usa: /contexto-boliviano o simplemente menciona Bolivia en tu chat.
+
+EJEMPLO DE USO
+--------------
+Tú: "Necesito costear una importación desde China, 100 unidades, CIF $500 cada una."
+
+Skill (automáticamente):
+→ Pregunta el dólar paralelo actual (no lo asume).
+→ Busca partida arancelaria NANDINA.
+→ Calcula: CIF × paralelo + gravamen + IVA + almacenaje + despachante + 5-10% margen aduanero.
+→ Suma 10-15% por volatilidad del diésel.
+→ Suma 15-20% como escenario de estrés.
+→ Advierte: tiempos 2-4 meses, riesgo de bloqueo, necesitas stock de 2-4 semanas.
+
+ESTRUCTURA
+----------
+├── SKILL.md                          La skill en sí (8 reglas operativas, sociología, estrategia)
+├── references/
+│   └── datos-volatiles.md           Todos los números (actualizables, marcados con volatilidad)
+├── README.md                         Manual completo de uso
+└── DESCRIPCION.txt                   Este archivo
+
+DATOS VOLATILIDAD
+-----------------
+Cada cifra en datos-volatiles.md está marcada:
+🔴 ALTA    (cambia en días/semanas — dólar paralelo, precio diésel).
+🟡 MEDIA   (cambia en meses — aranceles, cuotas RTS, inflación).
+🟢 BAJA    (estructural — 80% informalidad, regionalismos, bloqueos).
+
+La skill OBLIGA a verificar datos volátiles; no inventa cifras.
+
+PARA QUIÉN ES
+-------------
+→ Emprendedor que quiere vender en Bolivia (entiende mercado, márgenes, marketing real).
+→ Importador (costea realista, no te sorprenden las aduanas).
+→ Asesor/consultor (tienes un marco para explicar por qué los números no cierran).
+→ Quien se formaliza (evita sorpresas fiscales, elige régimen correcto).
+→ Quien expande regionalmente (adapta estrategia a cada región).
+
+REQUISITOS
+----------
+• Claude Code (cli, desktop, web app, o extensión IDE).
+• Acceso a ~/.claude/skills/ (permisos de escritura).
+• No hay dependencias externas.
+
+LIMITACIONES
+------------
+• El dólar paralelo no tiene fuente oficial → tú debes darlo.
+• Los datos envejecen → archivo de referencia tiene fecha de última verificación.
+• No reemplaza a contador/abogado boliviano → es asesor contextual.
+
+LICENCIA
+--------
+[Especificar licencia — MIT, CC-BY, etc.]
+
+VERSIÓN
+-------
+2.0.0 (2026-08-27)
+
+Separación de lógica (SKILL.md) de datos volátiles (referencias/datos-volatiles.md).
+Protocolo de actualización formalizado.
+
+---
+
+Para más detalles, lee README.md.

@@ -1,0 +1,21 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Locales
+*.local.md
+.env
+.env.local
+secretos.txt
+
+# Temporales
+*.tmp
+*.bak
